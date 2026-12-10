@@ -33,7 +33,7 @@
     "@types/node": "^26.6.11",
     "@vercel/ncc": "^0.45.0",
     "@vitest/coverage-v8": "^5.1.2",
-    "baseline-browser-mapping": "^2.11.41",
+    "baseline-browser-mapping": "^2.11.42",
     "fetch-mock": "^12.6.0",
     "jiti": "^2.7.0",
     "oxfmt": "^0.81.0",
@@ -46,7 +46,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.28.0",
+      "version": "12.29.0",
       "onFail": "download"
     },
     "runtime": {
