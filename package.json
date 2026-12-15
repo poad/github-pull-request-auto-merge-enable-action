@@ -33,14 +33,14 @@
     "@types/node": "^26.6.11",
     "@vercel/ncc": "^0.45.0",
     "@vitest/coverage-v8": "^5.1.2",
-    "baseline-browser-mapping": "^2.11.42",
+    "baseline-browser-mapping": "^2.11.43",
     "fetch-mock": "^12.6.0",
     "jiti": "^2.7.0",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },
   "devEngines": {
